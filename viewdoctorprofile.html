@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viewdoctorprofile</title>
+    <link rel="stylesheet" href="viewdoctorprofile.css">
+</head>
+
+<div class="Nm">
+    <header class="My">GENZA TWALAHA</header>
+</div>
+
+<body>
+
+    <div class="top-bar">
+        <p>Thanks for visiting Hope Medical Centre </p>
+    </div>
+
+    <div class="nav_bar">
+        <h1 class="logo">HM<span >C</span></h1>
+
+            <ul>
+                <li ><a href="index.html" class="active">Home</a> </li>
+                <li><a href="Aboutus.html"class="active">About Us</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="findaDr.html" class="active">Find A Doctor</a></li>
+                <li><a href="Howitworks.html">How it works &#x25BE</a>
+                <li><a href="questions.html"class="active">FAQ</a></li>
+                    <div class="drop_down">
+                        <ul>
+                            <li><a href="Appoitment.html" target="_blank">Book An Appoitment</a></li>
+                            <li><a href="patientportal.html" target="_blank">Patientsportal</a></li>
+                            
+                            
+                        </ul>
+                    </div>
+                </li>
+                <li><a href="questions.html" class="active">FAQ </i></a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+                <li><a href="login.html" class="btn-sign" class="active"> Sign Up </a></li>
+            </ul>
+    </div>
+   
+    <div class="page-title">
+        Doctor Profile
+    </div>
+
+
+    <main class="profile-container">
+
+        <div class="profile-header">
+
+            <img id="doctorImage"
+                 class="doctor-image"
+                 src=""
+                 alt="Doctor">
+
+            <div class="doctor-info">
+
+                <h1 id="doctorName"></h1>
+
+                <div class="specialty" id="doctorSpecialty"></div>
+
+                <p id="doctorDescription"></p>
+
+                <div class="details">
+
+                    <p>
+                        <strong>Experience:</strong>
+                        <span id="doctorExperience"></span>
+                    </p>
+
+                    <p>
+                        <strong>Location:</strong>
+                        <span id="doctorLocation"></span>
+                    </p>
+
+                    <p>
+                        <strong>Availability:</strong>
+                        <span id="doctorAvailability"></span>
+                    </p>
+
+                </div>
+
+                <div class="buttons">
+                    <a href="https://wa.me/256764137915" target="_blank" class="btn appointment-btn">
+                    Book Appointment
+                    </a>
+
+                    <a href="findaDr.html"
+                       class="btn back-btn">
+                        Back to Doctors
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <section class="profile-section">
+
+            <h2>About the Doctor</h2>
+
+            <p id="doctorAbout"></p>
+
+        </section>
+
+
+        <section class="profile-section">
+
+            <h2>Education & Qualifications</h2>
+
+            <ul id="doctorEducation"></ul>
+
+        </section>
+
+
+        <section class="profile-section">
+
+            <h2>Areas of Expertise</h2>
+
+            <ul id="doctorExpertise"></ul>
+
+        </section>
+       
+
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <center><div class="content">
+            <p>&copy;This website belongs to Hope Medical Centre</p>
+            <br>
+             <p>Registration Number: BAIT/26W/U/A1048</p>
+            </div>
+            </center>
+    </footer>
+
+
+    <script>
+
+        /*
+         * Doctor information
+         */
+
+        const doctors = {
+
+            john: {
+                name: "Dr. Genza Twalaha",
+                specialty: "Cardiologist",
+                image: "img/doctor kk.jpg",
+
+                description:
+                    "Dr. Genza Twalaha is a dedicated cardiologist committed to providing quality heart and cardiovascular care.",
+
+                experience: "9+ years",
+                location: "Hope Medical Centre Luzira near Total petro station",
+                availability: "Monday - Friday",
+
+                about:
+                    "Dr. Genza Twalaha specializes in the prevention, diagnosis and treatment of cardiovascular conditions. He works closely with patients to develop personalized treatment plans and promote better heart health.",
+
+                education: [
+                    "Bachelor of Medicine and Bachelor of Surgery",
+                    "Master of Medicine in Cardiology",
+                    "Certified Cardiovascular Specialist"
+                ],
+
+                expertise: [
+                    "Heart disease management",
+                    "Hypertension",
+                    "Cardiovascular screening",
+                    "Heart health consultations"
+                ]
+            },
+
+
+            sarah: {
+                name: "Dr. Sarah Nakato",
+                specialty: "Dermatologist",
+                image: "img/doctor sarah.jpg",
+
+                description:
+                    "Dr. Sarah Nakato is an experienced dermatologist providing professional skin, hair and nail care.",
+
+                experience: "10+ years",
+                location: "Hope Medical Centre Luzira near Total petro station",
+                availability: "Monday - Saturday",
+
+                about:
+                    "Dr. Sarah Nakato provides diagnosis and treatment for a wide range of skin conditions. She focuses on helping patients maintain healthy skin through personalized medical care.",
+
+                education: [
+                    "Bachelor of Medicine and Bachelor of Surgery at St Lawrence University",
+                    "Master of Medicine in Dermatology",
+                    "Advanced Dermatology Certification"
+                ],
+
+                expertise: [
+                    "Skin conditions",
+                    "Acne treatment",
+                    "Skin infections",
+                    "General dermatology"
+                ]
+            },
+
+
+            david: {
+                name: "Dr. David Mugisha",
+                specialty: "Pediatrician",
+                image: "img/doctor okello.jpg",
+
+                description:
+                    "Dr. David Mugisha is a pediatrician dedicated to providing compassionate healthcare for children.",
+
+                experience: "15 years",
+                location: "Hope Medical Centre Luzira near Total petro station",
+                availability: "Monday - Friday",
+
+                about:
+                    "Dr. David Mugisha provides healthcare services for infants, children and adolescents. He focuses on preventive care, diagnosis and treatment of childhood illnesses.",
+
+                education: [
+                    "Bachelor of Medicine and Bachelor of Surgery at Kampala University",
+                    "Master of Medicine in Pediatrics",
+                    "Pediatric Healthcare Certification"
+                ],
+
+                expertise: [
+                    "Child healthcare",
+                    "Childhood illnesses",
+                    "Vaccination consultations",
+                    "Growth and development monitoring"
+                ]
+            }
+
+        };
+
+
+        /*
+         * Get doctor ID from URL
+         *
+         * Example:
+         * doctor-profile.html?id=john
+         */
+
+        const urlParams = new URLSearchParams(window.location.search);
+
+        const doctorId = urlParams.get("id");
+
+        const doctor = doctors[doctorId];
+
+
+        /*
+         * Display doctor information
+         */
+
+        if (doctor) {
+
+            document.getElementById("doctorName").textContent =
+                doctor.name;
+
+            document.getElementById("doctorSpecialty").textContent =
+                doctor.specialty;
+
+            document.getElementById("doctorImage").src =
+                doctor.image;
+
+            document.getElementById("doctorImage").alt =
+                doctor.name;
+
+            document.getElementById("doctorDescription").textContent =
+                doctor.description;
+
+            document.getElementById("doctorExperience").textContent =
+                doctor.experience;
+
+            document.getElementById("doctorLocation").textContent =
+                doctor.location;
+
+            document.getElementById("doctorAvailability").textContent =
+                doctor.availability;
+
+            document.getElementById("doctorAbout").textContent =
+                doctor.about;
+
+
+            /*
+             * Education
+             */
+
+            const educationList =
+                document.getElementById("doctorEducation");
+
+            doctor.education.forEach(function(item) {
+
+                const li = document.createElement("li");
+
+                li.textContent = item;
+
+                educationList.appendChild(li);
+
+            });
+
+
+            /*
+             * Expertise
+             */
+
+            const expertiseList =
+                document.getElementById("doctorExpertise");
+
+            doctor.expertise.forEach(function(item) {
+
+                const li = document.createElement("li");
+
+                li.textContent = item;
+
+                expertiseList.appendChild(li);
+
+            });
+
+        } else {
+
+            /*
+             * If doctor ID doesn't exist
+             */
+
+            document.querySelector(".profile-container").innerHTML = `
+                <h2>Doctor Not Found</h2>
+                <p>Sorry, the doctor profile you are looking for does not exist.</p>
+                <br>
+                <a href="findaDr.html" class="btn back-btn">
+                    Back to Doctors
+                </a>
+            `;
+
+        }
+
+    </script>
+
+</body>
+</html>

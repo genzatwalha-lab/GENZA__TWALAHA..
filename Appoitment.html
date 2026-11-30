@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appoitment Form page</title>
+    <link rel="stylesheet" href="Appoitment.css">
+</head>
+
+
+<body>
+
+    <div class="top-bar">
+        <p>Thanks for visiting Hope Medical Centre </p>
+    </div>
+
+    <div class="nav_bar">
+        <h1 class="logo">HM<span >C</span></h1>
+            <ul>
+                <li ><a href="index.html" class="active">Home</a> </li>
+                <li><a href="Aboutus.html"class="active">About Us</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="findaDr.html" class="active">Find A Doctor</a></li>
+                <li><a href="Howitworks.html">How it works &#x25BE</a>
+                
+                    <div class="drop_down">
+                        <ul>
+                            <li><a href="Appoitment.html" target="_blank">Book An Appoitment</a></li>
+                            <li><a href="patientportal.html" target="_blank">patientportal</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li><a href="questions.html" class="active">FAQ </i></a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+                <li><a href="login.html" class="btn-sign" class="active"> Sign Up </a></li>
+            </ul>
+    </div>
+
+    <!-- Appointment Section -->
+    <section class="main">
+
+        <div class="container">
+
+            <div class="heading">
+                <h1>Book an Appointment</h1>
+                <p>
+                    Welcome to Hope Medical Centre.Please complete the form below to request a medical appointment with our healthcare team.
+                </p>
+            </div>
+
+            <form id="appointmentForm">
+
+                <!-- Patient Information -->
+                <h3>Patient Information</h3>
+                <br>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname"
+                               placeholder="Enter your full name"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Gender</label>
+                        <select id="gender" required>
+                            <option value="">Select Gender</option>
+                            <option>Male</option>
+                            <option>Female</option>
+                            <option>Other</option>
+                            <option>Prefer not to say</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone"
+                               placeholder="+256 700 000 000"
+                               pattern="[0-9+ ]{9,16}"
+                               required>
+                    </div>
+
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your Email">
+                </div>
+
+                <hr>
+                <br>
+
+                <!-- Appointment Details -->
+                <h3>Appointment Details</h3>
+                <br>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="department">Department</label>
+                        <select id="department" required>
+                            <option value="">Select Department</option>
+                            <option>General Consultation</option>
+                            <option>Preventive Care</option>
+                            <option>Dental Care</option>
+                            <option>Laboratory</option>
+                            <option>Child Healthcare</option>
+                            <option>Chronic Care Management</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="doctor">Preferred Doctor</label>
+                        <select id="doctor">
+                            <option value="">Select Doctor</option>
+                            <option>Dr. Genza Twalaha</option>
+                            <option>Dr. Sarah Nakato</option>
+                            <option>Dr. David Mugisha</option>
+                            <option>Any Available Doctor</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="date">Appointment Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">Appointment Time</label>
+                        <select id="time" required>
+                            <option value="">Select Time</option>
+                            <option>08:00 AM</option>
+                            <option>09:00 AM</option>
+                            <option>10:00 AM</option>
+                            <option>11:00 AM</option>
+                            <option>12:00 PM</option>
+                            <option>02:00 PM</option>
+                            <option>03:00 PM</option>
+                            <option>04:00 PM</option>
+                            <option>05:00 PM</option>
+                            <option>06:00 PM</option>
+                            <option>07:00 PM</option>
+                            <option>08:00 PM</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="reason">Reason for Visit</label>
+                    <textarea id="reason"
+                        placeholder="Briefly describe your reason for visiting..."
+                        required></textarea>
+                </div>
+
+                <button type="submit">
+                    <a href="findaDr.html" class="btn appointment-btn">REQUEST APPOITMENT</a>
+                    
+                </button>
+
+                <div id="successMessage"><strong>Appointment Request Submitted!</strong><br>Thank you for choosing Hope Medical Centre. Your request has been received. Our team will contact you for confirmation. </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy;This website belongs to hope medical centre</p>
+        <p>
+          Registration Number: BAIT/26W/U/A1048
+        </p>
+    </footer>
+
+    
+
+    <!-- JavaScript -->
+    <script>
+
+        // Prevent selecting past appointment dates
+        const appointmentDate = document.getElementById("date");
+
+        const today = new Date();
+        const localToday = new Date(
+            today.getTime() - today.getTimezoneOffset() * 60000
+        ).toISOString().split("T")[0];
+
+        appointmentDate.min = localToday;
+
+        // Form submission
+        document.getElementById("appointmentForm")
+            .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const name = document.getElementById("fullname").value;
+            const date = appointmentDate.value;
+
+            if (date < localToday) {
+                alert("Please select a valid appointment date.");
+                return;
+            }
+
+            document.getElementById("successMessage").style.display = "block";
+
+            alert("Thank you " + name +
+                "! Your appointment request has been submitted.");
+
+            this.reset();
+
+            appointmentDate.min = localToday;
+
+            document.getElementById("successMessage")
+                .scrollIntoView({ behavior: "smooth" });
+
+        });
+
+    </script>
+
+</body>
+</html>

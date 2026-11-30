@@ -1,0 +1,514 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .top-bar{
+    background-color:#63ADF2;
+    color: #545E75;
+    overflow: hidden;
+    white-space: nowrap;
+    border-bottom:3px solid #C03221;
+}
+
+.top-bar p {
+    display: inline-block;
+    padding-left:100% ;
+    animation: moveText 110s linear infinite;
+}
+@keyframes moveText{
+    0% {
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-100%);
+    }
+}
+
+
+.nav_bar{
+    background-color: black;
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+}
+
+.logo {
+    color: azure;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span{
+    color: #6DD6DA;
+
+}
+
+
+.nav_bar ul {
+    list-style: none;
+    display: flex;
+
+}
+
+.nav_bar ul li {
+  padding: 10px 10px;
+  position: relative;
+}
+
+.nav_bar ul li a {
+    color: azure;
+    text-decoration: none;
+    font-size: 15px;
+    transition: all 0.3s ;
+}
+
+
+.nav_bar ul li a:hover {
+    border-radius: 5px;
+    padding: 5px;
+    background-color: #0f2525;
+}
+
+.drop_down{
+    display: none;
+}
+
+.nav_bar ul li:hover .drop_down{
+    display: block;
+    position: absolute;
+    left:0;
+    top: 100%;
+    background-color:   black;
+}
+
+
+.nav_bar ul li:hover .drop_down ul{
+    display: block;
+    margin: 10px;   
+}
+.drop_down ul{
+    display: block;
+    margin: 10px;   
+}
+.navbar .menue .btn-sign{
+    color: black;
+    margin-left: 20px;
+    padding: 10px 25px;
+    /*font-size: 30px;*/
+    background: rgba(255,255,255,0.2);
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+.navbar .menue .btn-sign:hover{
+    background: #605B51;
+    color: #091413;
+}
+
+
+body {
+    background: #0875c9;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #ffffff;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+        
+
+header p {
+    color: #555;
+    font-size: 14px;
+}
+
+/* Main section */
+.main {
+    padding: 45px 15px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.heading h1 {
+    color: #07549b;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.heading p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Form layout */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+    font-size: 14px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #0875c9;
+    box-shadow: 0 0 4px rgba(8,117,201,0.3);
+}
+
+textarea {
+    resize: vertical;
+     min-height: 100px;
+}
+
+.full-width {
+    margin-bottom: 20px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    background: #07549b;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #16a36a;
+}
+
+/* Success message */
+#successMessage {
+    display: none;
+    background: #e0f7e9;
+    color: #126b37;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 20px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    background: #000000;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+footer p {
+    font-size: medium;
+    color: #fff;
+    line-height: 1.8;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    header {
+    justify-content: center;
+    text-align: center;
+    }
+
+.container {
+    padding: 22px 18px;
+}
+
+.form-row {
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.heading h1 {
+    font-size: 23px;
+    }
+}
+.btn{
+    text-decoration: none;
+    color: #fff;
+}
+
+.hh{
+    color:black;
+    font-family: 'Times New Roman', Times;
+    font-weight: 500;
+}
+
+.Na{
+    padding: 5px;
+    background-color: #407EBC;
+}
+
+
+
+/* =========================================
+   RESPONSIVE NAVIGATION
+   Uses your existing HTML classes
+   ========================================= */
+
+.nav_bar {
+    width: 100%;
+    min-height: 60px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding: 0 3%;
+}
+
+/* Your existing logo */
+.nav_bar .logo {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+/* Your existing navigation UL */
+.nav_bar ul {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: clamp(8px, 1.5vw, 25px);
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+
+    width: auto;
+}
+
+/* Your existing LI elements */
+.nav_bar ul li {
+    position: relative;
+    white-space: nowrap;
+}
+
+/* Your existing links */
+.nav_bar ul li a {
+    display: block;
+    text-decoration: none;
+
+    font-size: clamp(12px, 1.2vw, 17px);
+
+    padding: 10px 5px;
+
+    white-space: nowrap;
+}
+
+/* Sign up button */
+.nav_bar .btn-sign {
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   YOUR EXISTING DROPDOWN
+   ========================================= */
+
+.nav_bar .drop_down {
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    min-width: 200px;
+
+    z-index: 1000;
+}
+
+
+/* =========================================
+   TABLETS
+   ========================================= */
+
+@media screen and (max-width: 1000px) {
+
+    .nav_bar {
+        padding: 0 2%;
+    }
+
+    .nav_bar ul {
+        gap: 8px;
+    }
+
+    .nav_bar ul li a {
+        font-size: 13px;
+        padding: 8px 3px;
+    }
+
+}
+
+
+/* =========================================
+   PHONES
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+
+    .nav_bar {
+        min-height: 60px;
+        padding: 0 20px;
+    }
+
+    /*
+       The JavaScript will add "mobile-menu"
+       to your existing .nav_bar.
+    */
+
+    .nav_bar ul {
+        display: none;
+
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+
+        gap: 0;
+
+        margin: 0;
+        padding: 10px 0;
+
+        background: #000;
+
+        z-index: 9999;
+
+        box-sizing: border-box;
+    }
+
+    /* JavaScript adds this class */
+    .nav_bar.mobile-menu ul {
+        display: flex;
+    }
+
+
+    /* Individual menu items */
+    .nav_bar ul li {
+        width: 100%;
+        text-align: center;
+
+        white-space: normal;
+    }
+
+
+    /* Navigation links */
+    .nav_bar ul li a {
+        width: 100%;
+
+        padding: 15px 10px;
+
+        font-size: 16px;
+
+        box-sizing: border-box;
+    }
+
+
+    /* =====================================
+       MOBILE DROPDOWN
+       ===================================== */
+
+    .nav_bar .drop_down {
+        position: static;
+
+        width: 100%;
+        min-width: 0;
+    }
+
+
+    .nav_bar .drop_down ul {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+
+    .nav_bar .drop_down li {
+        width: 100%;
+    }
+
+
+    .nav_bar .drop_down a {
+        display: block;
+        padding: 12px;
+    }
+
+}
+
+
+/* =========================================
+   VERY SMALL PHONES
+   ========================================= */
+
+@media screen and (max-width: 400px) {
+
+    .nav_bar {
+        padding: 0 15px;
+    }
+
+    .nav_bar .logo {
+        font-size: 20px;
+    }
+
+}

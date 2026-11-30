@@ -1,0 +1,441 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #407EBC;
+    font-family: "Poppins", sans-serif;
+}
+.top-bar{
+    background-color:#63ADF2;
+    color: #545E75;
+    overflow: hidden;
+    white-space: nowrap;
+    border-bottom:3px solid #C03221;
+}
+
+.top-bar p {
+    display: inline-block;
+    padding-left:100% ;
+    animation: moveText 110s linear infinite;
+}
+@keyframes moveText{
+    0% {
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-100%);
+    }
+}
+
+
+.nav_bar{
+    background-color: black;
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+}
+
+.logo {
+    color: azure;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span{
+    color: #6DD6DA;
+
+}
+
+
+.nav_bar ul {
+    list-style: none;
+    display: flex;
+
+}
+
+.nav_bar ul li {
+  padding: 10px 10px;
+  position: relative;
+}
+
+.nav_bar ul li a {
+    color: azure;
+    text-decoration: none;
+    font-size: 15px;
+    transition: all 0.3s ;
+}
+
+
+.nav_bar ul li a:hover {
+    border-radius: 5px;
+    padding: 5px;
+    background-color: #0f2525;
+}
+
+.drop_down{
+    display: none;
+}
+
+.nav_bar ul li:hover .drop_down{
+    display: block;
+    position: absolute;
+    left:0;
+    top: 100%;
+    background-color:   black;
+}
+
+
+.nav_bar ul li:hover .drop_down ul{
+    display: block;
+    margin: 10px;   
+}
+.drop_down ul{
+    display: block;
+    margin: 10px;   
+}
+.navbar .menue .btn-sign{
+    color: black;
+    margin-left: 20px;
+    padding: 10px 25px;
+    /*font-size: 30px;*/
+    background: rgba(255,255,255,0.2);
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+.navbar .menue .btn-sign:hover{
+    background: #605B51;
+    color: #091413;
+}
+
+        /* Page title */
+.page-title {
+    background-color: #061312;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 28px;
+}
+
+        /* Profile area */
+.profile-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: white;
+    border-radius: 10px;
+    padding: 35px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.profile-header {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.doctor-image {
+    width: 300px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.doctor-info {
+    flex: 1;
+}
+
+.doctor-info h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+    color: #111;
+}
+
+.specialty {
+    color: #4285bd;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.doctor-info p {
+    color: #444;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.details {
+    margin-top: 20px;
+}
+
+.details p {
+    margin-bottom: 8px;
+}
+
+.details strong {
+    color: #111;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.appointment-btn {
+    background-color: #4285bd;
+    color: white;
+}
+
+.appointment-btn:hover {
+    background-color: #28689b;
+}
+
+.back-btn {
+    background-color: #666;
+    color: white;
+}
+
+.back-btn:hover {
+     background-color: #444;
+}
+
+/* Sections */
+.profile-section {
+    margin-top: 35px;
+    border-top: 1px solid #ddd;
+    padding-top: 25px;
+}
+
+.profile-section h2 {
+    color: #111;
+    margin-bottom: 15px;
+}
+
+.profile-section p {
+    color: #444;
+    line-height: 1.7;
+}
+
+.profile-section ul {
+    margin-left: 25px;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* Footer */
+footer {
+    background-color: #000;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+footer a {
+    color: #4285bd;
+    margin: 0 5px;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+
+nav {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+    gap: 10px;
+}
+
+nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.profile-header {
+    flex-direction: column;
+}
+
+.doctor-image {
+    width: 100%;
+    height: 350px;
+}
+
+.profile-container {
+    padding: 20px; 
+}
+ }
+.footer{
+    background-color: #000;
+    padding: 70px 0 ;
+}
+.footer p{
+    text-align: center;
+
+}
+.Nm{
+    padding: 5px;
+
+}
+.My{
+    color: #fff;
+    font-family: 'Times New Roman', Times;
+    font-weight: 500;
+    margin-left: 10px;
+    font-size: larger;
+}
+
+/* =========================================
+   TABLETS
+   ========================================= */
+
+@media screen and (max-width: 1000px) {
+
+    .nav_bar {
+        padding: 0 2%;
+    }
+
+    .nav_bar ul {
+        gap: 8px;
+    }
+
+    .nav_bar ul li a {
+        font-size: 13px;
+        padding: 8px 3px;
+    }
+
+}
+
+
+/* =========================================
+   PHONES
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+
+    .nav_bar {
+        min-height: 60px;
+        padding: 0 20px;
+    }
+
+    /*
+       The JavaScript will add "mobile-menu"
+       to your existing .nav_bar.
+    */
+
+    .nav_bar  ul {
+        display: none;
+
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+
+        gap: 0;
+
+        margin: 0;
+        padding: 10px 0;
+
+        background: #000;
+
+        z-index: 9999;
+
+        box-sizing: border-box;
+    }
+
+    /* JavaScript adds this class */
+    .nav_bar.mobile-menu  ul {
+        display: flex;
+    }
+
+
+    /* Individual menu items */
+    .nav_bar ul li {
+        width: 100%;
+        text-align: center;
+
+        white-space: normal;
+    }
+
+
+    /* Navigation links */
+    .nav_bar ul li  a {
+        width: 100%;
+
+        padding: 15px 10px;
+
+        font-size: 16px;
+
+        box-sizing: border-box;
+    }
+
+
+    /* =====================================
+       MOBILE DROPDOWN
+       ===================================== */
+
+    .nav_bar .drop_down {
+        position: static;
+
+        width: 100%;
+        min-width: 0;
+    }
+
+
+    .nav_bar .drop_down ul {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+
+    .nav_bar .drop_down li {
+        width: 100%;
+    }
+
+
+    .nav_bar .drop_down a {
+        display: block;
+        padding: 12px;
+    }
+
+}
+
+
+/* =========================================
+   VERY SMALL PHONES
+   ========================================= */
+
+@media screen and (max-width: 400px) {
+
+    .nav_bar {
+        padding: 0 15px;
+    }
+
+    .nav_bar .logo {
+        font-size: 20px;
+    }
+
+}

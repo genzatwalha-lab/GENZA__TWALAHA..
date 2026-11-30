@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Howitworks</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<div class="Nm">
+    <header class="My">GENZA TWALAHA</header>
+</div>
+
+<body>
+
+    <div class="top-bar">
+        <p>Thanks for visiting Hope Medical Centre</p>
+    </div>
+
+    <div class="nav_bar">
+        <h1 class="logo">HM<span >C</span></h1>
+
+            <ul>
+                <li ><a href="index.html" class="active">Home</a> </li>
+                <li><a href="Aboutus.html"class="active">About Us</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="findaDr.html" class="active">Find A Doctor</a></li>
+                <li><a href="Howitworks.html">How it works &#x25BE</a>
+                
+                    <div class="drop_down">
+                        <ul>
+                            <li><a href="Appoitment.html" target="_blank">Book An Appoitment</a></li>
+                            <li><a href="patientportal.html" target="_blank">patientportal</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li><a href="questions.html" class="active">FAQ </i></a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+                <li><a href="login.html" class="btn-sign" class="active"> Sign Up </a></li>
+            </ul>
+    </div>
+
+
+
+    <main>
+        <!-- Hero section inspired by the reference, but using your HMC colours -->
+        <section class="contact-hero">
+            <div class="hero-pattern"></div>
+            <div class="hero-content">
+                <span class="hero-label">HOPE MEDICAL CENTRE</span>
+                <h1>Contact <span>Us</span></h1>
+                <br>
+                <p>
+                    Need an expert? You are more than welcome to leave your contact
+                    information and we will be in touch shortly.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact cards -->
+        <section class="contact-section">
+            <div class="section-heading">
+                <p class="eyebrow">WE ARE HERE FOR YOU</p>
+                <h2>Let's <span>Connect</span></h2>
+                <p>
+                    Reach Hope Medical Centre through any of the options below.
+                    Our team is ready to assist with enquiries, appointments and
+                    information about our medical services.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+
+                <article class="contact-card">
+                    <div class="icon-circle" aria-hidden="true">
+                        <!--span class="icon">⌖</span-->
+                    </div>
+                    <h3>Visit Us</h3>
+                    <p class="card-description">
+                        Find us at our medical centre in Luzira Near Total petro Station.
+                    </p>
+                    <div class="card-detail">
+                        <strong>Location</strong>
+                        <span>Luzira, Kampala</span>
+                    </div>
+                    <div class="card-detail">
+                        <strong>Working Hours</strong>
+                        <span>8:00 AM – 8:00 PM</span>
+                    </div>
+                    <a href="#" class="card-link">Get directions <span></span></a>
+                </article>
+
+                <article class="contact-card">
+                    <div class="icon-circle" aria-hidden="true">
+                        <!--span class="icon">☎</span-->
+                    </div>
+                    <h3>Call Us</h3>
+                    <p class="card-description">
+                        Speak directly with Hope Medical Centre for quick assistance.
+                    </p>
+                    <div class="card-detail">
+                        <strong>Toll Free</strong>
+                        <span>+256 764 137 915</span>
+                    </div>
+                    <button class="card-link copy-button" data-copy="+256 764 137 915">
+                        Copy number <span></span>
+                    </button>
+                </article>
+
+                <article class="contact-card">
+                    <div class="icon-circle" aria-hidden="true">
+                        <!--span class="icon">✉</span-->
+                    </div>
+                    <h3>Email Us</h3>
+                    <p class="card-description">
+                        Send us your questions and our team will respond as soon as possible.
+                    </p>
+                    <div class="card-detail">
+                        <strong>Email</strong>
+                        <span>info@hopemedic.com</span>
+                    </div>
+                    <div class="card-detail">
+                        <strong>Alternative</strong>
+                        <span>hmc@gmail.com</span>
+                    </div>
+                    <a class="card-link" href="mailto:info@hopemedic.com">
+                        Send an email <span></span>
+                    </a>
+                </article>
+
+            </div>
+
+            <!-- Small call-to-action strip -->
+            <div class="contact-note">
+                <div>
+                    <span class="note-labe">NEED HELP?</span>
+                    <h3>We are ready to hear from you.</h3>
+                </div>
+                <a href="tel:+256764137915" class="primary-button">Call Hope Medical Centre</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© This Website belongs to Hope Medical Centre</p>
+        <p>Registration Number: BAIT/26W/U/A1048</p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script>
+    
+// HOPE MEDICAL CENTRE - CONTACT PAGE JS
+
+
+document.addEventListener("DOMContentLoaded", () => {
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+    const toast = document.getElementById("toast");
+
+    // Mobile navigation
+    menuToggle.addEventListener("click", () => {
+        const isOpen = mainNav.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+
+    // Close mobile menu after selecting a link
+    mainNav.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            mainNav.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+
+    // Copy phone number
+    document.querySelectorAll(".copy-button").forEach(button => {
+        button.addEventListener("click", async () => {
+            const value = button.dataset.copy;
+
+            try {
+                await navigator.clipboard.writeText(value);
+                showToast("Phone number copied: " + value);
+            } catch (error) {
+                showToast("Phone number: " + value);
+            }
+        });
+    });
+
+    // Simple reveal effect for cards
+    const cards = document.querySelectorAll(".contact-card");
+
+    if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+            entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = "1";
+                        entry.target.style.transform = "translateY(0)";
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.15 }
+        );
+
+        cards.forEach((card, index) => {
+            card.style.opacity = "0";
+            card.style.transform = "translateY(25px)";
+            card.style.transition =
+                `opacity .55s ease ${index * 0.12}s, transform .55s ease ${index * 0.12}s, box-shadow .3s ease`;
+            observer.observe(card);
+        });
+    }
+
+    function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add("show");
+
+        clearTimeout(window.toastTimer);
+        window.toastTimer = setTimeout(() => {
+            toast.classList.remove("show");
+        }, 2500);
+    }
+});
+
+    </script>
+</body>
+</html>
